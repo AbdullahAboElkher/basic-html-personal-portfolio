@@ -2,6 +2,10 @@
 
 A simple personal portfolio website built using **HTML5** to showcase personal information, technical skills, professional experience, and contact details.
 
+## 🌐 Live Demo
+
+[View Live Website](https://abdullahaboelkher.github.io/basic-html-personal-portfolio/)
+
 ## 📌 Project Overview
 
 This project is a basic personal portfolio website designed to present a developer's profile in a clean and organized layout.
